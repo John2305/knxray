@@ -8,16 +8,16 @@
         "pillar": "pillar"
       },
       "locked": {
-        "lastModified": 1797177356,
-        "narHash": "sha256-WL0VP5Gjdlt8cDA3KIrUkxQyULk/nmcSSTOkUtlSFpA=",
-        "rev": "0684cf6b3ca10de4c3d3d171bb6dfc7f08212834",
-        "revCount": 305,
+        "lastModified": 1798577622,
+        "narHash": "sha256-tEoiKxQ3Ps4TPh2M7a37YWZBfYvtLByGeGgspFp9S+4=",
+        "rev": "73913956a2be2ede29387dc44a3867bcf2564254",
+        "revCount": 319,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/dataheld/maxheld/0.1.305%2Brev-0684cf6b3ca10de4c3d3d171bb6dfc7f08212834/01a27024-425a-7162-9c53-3079d2b0c3bd/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/dataheld/maxheld/0.1.319%2Brev-73913956a2be2ede29387dc44a3867bcf2564254/01a2c398-bcd5-7902-a0dd-846a3e4e823e/source.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://flakehub.com/f/dataheld/maxheld/%2A"
+        "url": "https://flakehub.com/f/dataheld/maxheld/0.1.%2A"
       }
     },
     "flake-parts": {
@@ -59,12 +59,12 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797089183,
-        "narHash": "sha256-8pBgmprtVWV3hA7J31K7NwHl9W8G9B27mjrBEAHa/yM=",
-        "rev": "ff8c1669a92f2e940794464130164ea73ed8c9a6",
-        "revCount": 1131858,
+        "lastModified": 1798433153,
+        "narHash": "sha256-QrYslaqZivGIsnmrhSal4Jb/S4zR0DQvNH4F2uDWxG0=",
+        "rev": "c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684",
+        "revCount": 1133348,
         "type": "tarball",
-        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2611.1131858%2Brev-ff8c1669a92f2e940794464130164ea73ed8c9a6/01a26de8-fb52-7982-9f0e-6ca73a2c97ad/source.tar.gz"
+        "url": "https://api.flakehub.com/f/pinned/NixOS/nixpkgs/0.2611.1133348%2Brev-c0e0185d28c3e3e945c9a937dc59cc1f7ea5c684/01a2c051-caa4-7303-becf-b238cb46037d/source.tar.gz"
       },
       "original": {
         "type": "tarball",
