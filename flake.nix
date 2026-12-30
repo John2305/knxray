@@ -51,6 +51,17 @@
               '';
             };
           };
+          # Adopts the already deployed Worker; drop after one deploy.
+          terranix.terranixConfigurations.deploy.modules = [
+            {
+              import = [
+                {
+                  to = "cloudflare_worker.site";
+                  id = "\${var.account_id}/knxray";
+                }
+              ];
+            }
+          ];
           nullkomma.python.test.packages = [ pkgs.git ];
           nullkomma.editor.vscode.settings."files.associations"."*.ambr" = "json";
         };
